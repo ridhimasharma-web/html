@@ -1,0 +1,48 @@
+div{
+    color: burlywood;
+    background-color: brown;
+    height: 100px;
+    width: 100px;
+}
+span{
+    color: cadetblue;
+    
+}
+.cl1{
+    color: cornflowerblue;
+    background-color: crimson;
+    height: 100px;
+    width: 100px;
+}
+.cl2{
+    color: blueviolet;
+    background-color: brown;
+    height: 100px;
+    width: 100px;
+}
+.cl3{
+    color: blue;
+    background-color: rgb(20, 83, 220);
+    height: 100px;
+    width: 100px;
+}
+body{
+    background-color: rgb(226, 173, 212);
+    background-image: url(../code/doraemon.png),url(./pexels-secret-garden-333350-931177.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll;
+    background-blend-mode: lighten;
+} 
+div{
+    width: 300px;
+    height: 200px;
+    border: 10px double greenyellow;
+    padding: 25px;
+    background-image:url(./pexels-secret-garden-333350-931177.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-origin: padding-box;
+    background-color: black;
+}
